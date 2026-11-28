@@ -10,7 +10,7 @@ A third-person tactical sci-fi shooter built in Unreal Engine with C++ and Bluep
 
 | | | |
 |---|---|---|
-| ![Main menu](screenshots/main-menu.png) | ![Player death screen](screenshots/player-death.png) | ![Mission complete screen](screenshots/mission-complete.png) |
+| ![Main menu](Screenshots/main-menu.png) | ![Player death screen](Screenshots/player-death.png) | ![Mission complete screen](Screenshots/mission-complete.png) |
 | Main menu | Player death screen | Mission complete screen |
 
 ## Gameplay
